@@ -1,4 +1,4 @@
-# Personal Finance Tracker
+# FinTrack — Personal Finance Tracker
 
 A production-oriented MERN application for securely tracking income, expenses, budgets, analytics, and monthly reports.
 
